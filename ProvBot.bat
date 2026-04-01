@@ -2,6 +2,11 @@
 setlocal
 chcp 65001 >nul
 setlocal EnableDelayedExpansion
+::ProvisionBot version 4.1.x
+::Created by Matt Tekker 5/18/2024
+::updated 4/01/26
+::This Application is for creating user accounts from ERF data, or something like that.
+echo ^*^*^*^*^*^*^*^* d('v'd) ProvBot ^*^*^*^*^*^*^*
 
 for %%I in ("%~dp0..") do set "PROJECT_ROOT=%%~fI"
 set "SCENES_FILE=%PROJECT_ROOT%\databae\shakespeare_scenes.json"
